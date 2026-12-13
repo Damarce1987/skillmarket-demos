@@ -1,0 +1,44 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+site:
+  title: "@LUMINAOFSOL Docs"
+  structure:
+    - type: section
+      key: section-1
+      title: "@LUMINAOFSOL Docs"
+      path: luminaofsol-docs
+      description: ""
+      default: true
+      children:
+        - type: space
+          key: space-1
+          title: Docs
+          path: docs
+          default: true
+          content:
+            directory: ./luminaofsol-docs/docs
+    - type: section
+      key: section-2
+      title: Untitled
+      path: untitled
+      children:
+        - type: space
+          key: space-2
+          title: Untitled
+          path: untitled
+          default: true
+          draft: true
+          content:
+            directory: null
+    - type: section
+      key: section-3
+      title: API Reference
+      path: api-reference
+      children:
+        - type: space
+          key: space-3
+          title: API Reference
+          path: api-reference
+          default: true
+          draft: true
+          content:
+            directory: ./api-reference
